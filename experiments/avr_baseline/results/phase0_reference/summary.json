@@ -1,0 +1,46 @@
+{
+  "firmware": "block_buffer_baseline/firmware/reference (unchanged)",
+  "flash_b": 22486,
+  "static_sram_b": 1033,
+  "stored_reference_median_us": 10668.0,
+  "stored_reference_accuracy": 0.890511,
+  "sessions": {
+    "s1": {
+      "accuracy": 0.8905109489051095,
+      "correct": 1342,
+      "samples": 1507,
+      "median_us": 10668.0,
+      "min_us": 10664,
+      "max_us": 10672,
+      "mean_us": 10668.667,
+      "n_latency": 300
+    },
+    "s2": {
+      "accuracy": 0.8905109489051095,
+      "correct": 1342,
+      "samples": 1507,
+      "median_us": 10668.0,
+      "min_us": 10664,
+      "max_us": 10676,
+      "mean_us": 10669.08,
+      "n_latency": 300
+    },
+    "s3": {
+      "accuracy": 0.8905109489051095,
+      "correct": 1342,
+      "samples": 1507,
+      "median_us": 10668.0,
+      "min_us": 10664,
+      "max_us": 10676,
+      "mean_us": 10668.693,
+      "n_latency": 300
+    }
+  },
+  "combined": {
+    "median_us": 10668.0,
+    "min_us": 10664,
+    "max_us": 10676,
+    "n_latency": 900
+  },
+  "accuracy_all_sessions": 0.8905109489051095
+}

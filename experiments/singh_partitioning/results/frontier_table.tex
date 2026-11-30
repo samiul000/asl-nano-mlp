@@ -1,0 +1,21 @@
+\begin{tabular}{llrrrr}
+\toprule
+Topology & Layer & Weights & FP32 & Int16 & Int8 \\
+\midrule
+small1 & 42x16 & 672 & -- & \checkmark & \checkmark \\
+small1 & 16x8 & 128 & \checkmark & \checkmark & \checkmark \\
+small1 & 8x5 & 40 & \checkmark & \checkmark & \checkmark \\
+small2 & 42x24 & 1008 & -- & -- & \checkmark \\
+small2 & 24x12 & 288 & \checkmark & \checkmark & \checkmark \\
+small2 & 12x5 & 60 & \checkmark & \checkmark & \checkmark \\
+current & 42x32 & 1344 & -- & -- & \checkmark \\
+current & 32x16 & 512 & -- & \checkmark & \checkmark \\
+current & 16x5 & 80 & \checkmark & \checkmark & \checkmark \\
+large1 & 42x48 & 2016 & -- & -- & -- \\
+large1 & 48x24 & 1152 & -- & -- & \checkmark \\
+large1 & 24x5 & 120 & \checkmark & \checkmark & \checkmark \\
+large2 & 42x64 & 2688 & -- & -- & -- \\
+large2 & 64x32 & 2048 & -- & -- & -- \\
+large2 & 32x5 & 160 & \checkmark & \checkmark & \checkmark \\
+\bottomrule
+\end{tabular}

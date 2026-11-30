@@ -1,0 +1,98 @@
+[
+  {
+    "id": "fp32_flash",
+    "precision": 0,
+    "perlayer": 0,
+    "stage": 0,
+    "ok": true,
+    "flash_b": 14116,
+    "static_sram_b": 1051,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_asl\\fp32_flash",
+    "error": null
+  },
+  {
+    "id": "fp32_ram",
+    "precision": 0,
+    "perlayer": 0,
+    "stage": 1,
+    "ok": true,
+    "flash_b": 14244,
+    "static_sram_b": 6427,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_asl\\fp32_ram",
+    "error": null
+  },
+  {
+    "id": "int16_pn_flash",
+    "precision": 1,
+    "perlayer": 0,
+    "stage": 0,
+    "ok": true,
+    "flash_b": 10558,
+    "static_sram_b": 1051,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_asl\\int16_pn_flash",
+    "error": null
+  },
+  {
+    "id": "int16_pl_flash",
+    "precision": 1,
+    "perlayer": 1,
+    "stage": 0,
+    "ok": true,
+    "flash_b": 10558,
+    "static_sram_b": 1051,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_asl\\int16_pl_flash",
+    "error": null
+  },
+  {
+    "id": "int16_pl_ram",
+    "precision": 1,
+    "perlayer": 1,
+    "stage": 1,
+    "ok": true,
+    "flash_b": 10760,
+    "static_sram_b": 6427,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_asl\\int16_pl_ram",
+    "error": null
+  },
+  {
+    "id": "int8_pn_flash",
+    "precision": 2,
+    "perlayer": 0,
+    "stage": 0,
+    "ok": true,
+    "flash_b": 8612,
+    "static_sram_b": 1051,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_asl\\int8_pn_flash",
+    "error": null
+  },
+  {
+    "id": "int8_pl_flash",
+    "precision": 2,
+    "perlayer": 1,
+    "stage": 0,
+    "ok": true,
+    "flash_b": 8612,
+    "static_sram_b": 1051,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_asl\\int8_pl_flash",
+    "error": null
+  },
+  {
+    "id": "int8_pl_ram",
+    "precision": 2,
+    "perlayer": 1,
+    "stage": 1,
+    "ok": true,
+    "flash_b": 8794,
+    "static_sram_b": 6427,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_asl\\int8_pl_ram",
+    "error": null
+  }
+]

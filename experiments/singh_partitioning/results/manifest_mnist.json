@@ -1,0 +1,24 @@
+{
+  "date": "2026-10-22T01:23:26",
+  "arduino_cli": "arduino-cli  Version: 1.5.2-rc.1 Commit: fef6e48df Date: 2026-07-23T11:13:25Z",
+  "avr_core": "1.8.8",
+  "avr_gcc": "7.3.0-atmel3.6.1-arduino7",
+  "git_commit": "26a236ec017fc1bfc92811fe2183fc13aab758d5",
+  "experiment": "singh_partitioning/part_a",
+  "sessions": 3,
+  "n_per_pass": 300,
+  "accuracy_limit": 0,
+  "fqbn": "arduino:avr:nano:cpu=atmega328old",
+  "port": "COM5",
+  "clock_hz": 16000000,
+  "board": "Arduino Nano, ATmega328P, old bootloader",
+  "library_commit": "92ae6118c11cee9afab3b3b1af336a7b545113ea",
+  "configs": [
+    "fp32_flash_b1",
+    "int16_flash_b1",
+    "int16_ram_b3",
+    "int8_flash_b1",
+    "int8_ram_b1",
+    "int8_ram_b3"
+  ]
+}

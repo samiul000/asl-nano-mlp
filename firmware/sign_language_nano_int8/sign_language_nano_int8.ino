@@ -9,7 +9,6 @@
  * 50% weight storage savings vs INT16 variant, ~1.1% accuracy drop.
  *
  * Built by Al Mahmud Samiul
- * Email: amsamiul.dev@gmail.com; Website: https://amsamiul.vercel.app
 */
 
 #include <Wire.h>

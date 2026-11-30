@@ -1,0 +1,24 @@
+{
+  "samples": 1507,
+  "direct_accuracy": 0.8905,
+  "per_k": {
+    "1": {
+      "exact_logits": 1507,
+      "pred_agreement": 1507
+    },
+    "2": {
+      "exact_logits": 1507,
+      "pred_agreement": 1507
+    },
+    "4": {
+      "exact_logits": 1507,
+      "pred_agreement": 1507
+    },
+    "8": {
+      "exact_logits": 1507,
+      "pred_agreement": 1507
+    }
+  },
+  "repo_float_accuracy": 0.8958,
+  "agreement_with_repo_float": 0.9834
+}

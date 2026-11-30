@@ -1,0 +1,16 @@
+{
+  "date": "2026-10-20T13:17:32",
+  "arduino_cli": "arduino-cli  Version: 1.5.2-rc.1 Commit: fef6e48df Date: 2026-07-23T11:13:25Z",
+  "avr_core": "1.8.8",
+  "avr_gcc": "7.3.0-atmel3.6.1-arduino7",
+  "git_commit": "26a236ec017fc1bfc92811fe2183fc13aab758d5",
+  "experiment": "izotov_lognnet",
+  "sessions": 3,
+  "n_per_pass": 300,
+  "fqbn": "arduino:avr:nano:cpu=atmega328old",
+  "port": "COM5",
+  "clock_hz": 16000000,
+  "board": "Arduino Nano, ATmega328P, old bootloader",
+  "upstream_commit": "d4088176f1f493964b1fce04ec9d87ab25aef359",
+  "primary_int16_rows": true
+}

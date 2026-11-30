@@ -1,0 +1,6 @@
+layer,input_size,output_size,neurons,activation,weights,bias,total_params
+input,42,42,42,none,0,0,0
+hidden1,42,32,32,ReLU,1344,32,1376
+hidden2,32,16,16,ReLU,512,16,528
+output,16,5,5,softmax,80,5,85
+total,42,5,95,,1936,53,1989

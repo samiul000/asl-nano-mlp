@@ -1,0 +1,9 @@
+{
+  "test_samples": 1507,
+  "accuracy": {
+    "float": 0.8958,
+    "int8_per_row_dequant": 0.8845,
+    "int8_per_tensor_dequant": 0.921,
+    "int8_per_tensor_full_integer": 0.9224
+  }
+}

@@ -1,46 +1,85 @@
+# ---------------------------------------------------------------------------
+# Python
+# ---------------------------------------------------------------------------
 .venv/
+venv/
 __pycache__/
-*.pyc
-*.pyo
+*.py[cod]
 
-# Generated model weights
+# ---------------------------------------------------------------------------
+# Local artefacts produced by the pipeline (regenerate with src/)
+# ---------------------------------------------------------------------------
 model.pt
-experiments/models/
-experiments/scripts/
 train_metrics.json
 eval_report.json
+models/*.task
+experiments/models/
+src/plot_*.py
 
-# Downloaded models
-models/hand_landmarker.task
+# Downloaded datasets
+dataset/mnist/
 
-# OS files
+# ---------------------------------------------------------------------------
+# Paper / submission material (kept out of the code release)
+# ---------------------------------------------------------------------------
+article/
+arxiv_submission/
+Graphical_Abstract.*
+*.pdf
+*.docx
+
+# LaTeX build intermediates
+*.aux
+*.log
+*.synctex.gz
+*.bbl
+*.blg
+*.out
+*.fls
+*.fdb_latexmk
+*.toc
+
+# Rendered figures (regenerate with src/plot_*.py)
+results/**/*.png
+
+# ---------------------------------------------------------------------------
+# Arduino / AVR build artefacts
+# ---------------------------------------------------------------------------
+build/
+build_*/
+.pio/
+*.elf
+*.hex
+*.map
+*.o
+*.d
+*.a
+
+# Known-wrong archive from an early MNIST topology (superseded)
+experiments/singh_partitioning/results/archive_wrong_arch_16-12-12-10/
+
+# ---------------------------------------------------------------------------
+# OS / editor noise
+# ---------------------------------------------------------------------------
 .DS_Store
 Thumbs.db
+desktop.ini
+~$*
 
-# Organized data for article writing
+# Local arduino-cli build trees
+phase0_reference_build/
+*.eep
+*.bin
+
+
+docs/evidence/
+docs/report/
+research.md
+# ---------------------------------------------------------------------------
+# Study notes / checkpoints / paper-support docs (kept local)
+# ---------------------------------------------------------------------------
+experiments/models/
+experiments/notes/
+docs/evidence/
+docs/report/
 docs/research.md
-docs/research.d
-
-# Specific output files to ignore
-output/*.png
-output/figures/accuracy_*.png
-output/figures/architecture_dataflow.png
-output/figures/confusion_matrices.png
-output/figures/pipeline_bottleneck.png
-output/figures/stack_usage.png
-output/stream_*.csv
-output/model_comparison.csv
-output/model_comparison_all.csv
-output/quantized_eval.json
-output/neuron_table.csv
-
-# Plot and comparison scripts
-plot_*.py
-compare_*.py
-
-# Extras
-DATA_CHECKLIST.md
-DATA_PLAN.md
-NEW_DATA_RESULTS.md
-TODO.txt
-Graphical_Abstract.png

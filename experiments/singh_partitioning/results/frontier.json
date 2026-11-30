@@ -1,0 +1,662 @@
+[
+  {
+    "stage_bits": 32,
+    "maxw": 64,
+    "ok": true,
+    "flash_b": 3734,
+    "static_sram_b": 632,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_64",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 96,
+    "ok": true,
+    "flash_b": 3734,
+    "static_sram_b": 760,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_96",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 128,
+    "ok": true,
+    "flash_b": 3734,
+    "static_sram_b": 888,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_128",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 160,
+    "ok": true,
+    "flash_b": 3734,
+    "static_sram_b": 1016,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_160",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 192,
+    "ok": true,
+    "flash_b": 3734,
+    "static_sram_b": 1144,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_192",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 224,
+    "ok": true,
+    "flash_b": 3734,
+    "static_sram_b": 1272,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_224",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 256,
+    "ok": true,
+    "flash_b": 3736,
+    "static_sram_b": 1400,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_256",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 288,
+    "ok": true,
+    "flash_b": 3736,
+    "static_sram_b": 1528,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_288",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 320,
+    "ok": true,
+    "flash_b": 3736,
+    "static_sram_b": 1656,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_320",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 352,
+    "ok": true,
+    "flash_b": 3736,
+    "static_sram_b": 1784,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_352",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 384,
+    "ok": true,
+    "flash_b": 3736,
+    "static_sram_b": 1912,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_384",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 416,
+    "ok": true,
+    "flash_b": 3734,
+    "static_sram_b": 2040,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_416",
+    "error": null
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 448,
+    "ok": false,
+    "flash_b": 3736,
+    "static_sram_b": 2168,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_448",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 480,
+    "ok": false,
+    "flash_b": 3736,
+    "static_sram_b": 2296,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_480",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 512,
+    "ok": false,
+    "flash_b": 3736,
+    "static_sram_b": 2424,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_512",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 640,
+    "ok": false,
+    "flash_b": 3736,
+    "static_sram_b": 2936,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_640",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 768,
+    "ok": false,
+    "flash_b": 3736,
+    "static_sram_b": 3448,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_768",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 1024,
+    "ok": false,
+    "flash_b": 3740,
+    "static_sram_b": 4472,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_1024",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 1344,
+    "ok": false,
+    "flash_b": 3740,
+    "static_sram_b": 5752,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_1344",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 1536,
+    "ok": false,
+    "flash_b": 3740,
+    "static_sram_b": 6520,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_1536",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 1792,
+    "ok": false,
+    "flash_b": 3740,
+    "static_sram_b": 7544,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_1792",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 32,
+    "maxw": 2048,
+    "ok": false,
+    "flash_b": 3740,
+    "static_sram_b": 8568,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\32_2048",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 64,
+    "ok": true,
+    "flash_b": 4060,
+    "static_sram_b": 504,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_64",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 96,
+    "ok": true,
+    "flash_b": 4060,
+    "static_sram_b": 568,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_96",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 128,
+    "ok": true,
+    "flash_b": 4060,
+    "static_sram_b": 632,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_128",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 160,
+    "ok": true,
+    "flash_b": 4060,
+    "static_sram_b": 696,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_160",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 192,
+    "ok": true,
+    "flash_b": 4060,
+    "static_sram_b": 760,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_192",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 224,
+    "ok": true,
+    "flash_b": 4060,
+    "static_sram_b": 824,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_224",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 256,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 888,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_256",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 288,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 952,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_288",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 320,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 1016,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_320",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 352,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 1080,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_352",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 384,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 1144,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_384",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 416,
+    "ok": true,
+    "flash_b": 4060,
+    "static_sram_b": 1208,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_416",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 448,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 1272,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_448",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 480,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 1336,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_480",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 512,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 1400,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_512",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 640,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 1656,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_640",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 768,
+    "ok": true,
+    "flash_b": 4062,
+    "static_sram_b": 1912,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_768",
+    "error": null
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 1024,
+    "ok": false,
+    "flash_b": 4066,
+    "static_sram_b": 2424,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_1024",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 1344,
+    "ok": false,
+    "flash_b": 4066,
+    "static_sram_b": 3064,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_1344",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 1536,
+    "ok": false,
+    "flash_b": 4066,
+    "static_sram_b": 3448,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_1536",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 1792,
+    "ok": false,
+    "flash_b": 4066,
+    "static_sram_b": 3960,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_1792",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 16,
+    "maxw": 2048,
+    "ok": false,
+    "flash_b": 4066,
+    "static_sram_b": 4472,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\16_2048",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 64,
+    "ok": true,
+    "flash_b": 4108,
+    "static_sram_b": 440,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_64",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 96,
+    "ok": true,
+    "flash_b": 4108,
+    "static_sram_b": 472,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_96",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 128,
+    "ok": true,
+    "flash_b": 4108,
+    "static_sram_b": 504,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_128",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 160,
+    "ok": true,
+    "flash_b": 4108,
+    "static_sram_b": 536,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_160",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 192,
+    "ok": true,
+    "flash_b": 4108,
+    "static_sram_b": 568,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_192",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 224,
+    "ok": true,
+    "flash_b": 4108,
+    "static_sram_b": 600,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_224",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 256,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 632,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_256",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 288,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 664,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_288",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 320,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 696,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_320",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 352,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 728,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_352",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 384,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 760,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_384",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 416,
+    "ok": true,
+    "flash_b": 4108,
+    "static_sram_b": 792,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_416",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 448,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 824,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_448",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 480,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 856,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_480",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 512,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 888,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_512",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 640,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 1016,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_640",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 768,
+    "ok": true,
+    "flash_b": 4110,
+    "static_sram_b": 1144,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_768",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 1024,
+    "ok": true,
+    "flash_b": 4114,
+    "static_sram_b": 1400,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_1024",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 1344,
+    "ok": true,
+    "flash_b": 4114,
+    "static_sram_b": 1720,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_1344",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 1536,
+    "ok": true,
+    "flash_b": 4114,
+    "static_sram_b": 1912,
+    "fits_sram": true,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_1536",
+    "error": null
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 1792,
+    "ok": false,
+    "flash_b": 4114,
+    "static_sram_b": 2168,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_1792",
+    "error": "compile failed"
+  },
+  {
+    "stage_bits": 8,
+    "maxw": 2048,
+    "ok": false,
+    "flash_b": 4114,
+    "static_sram_b": 2424,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_frontier\\8_2048",
+    "error": "compile failed"
+  }
+]

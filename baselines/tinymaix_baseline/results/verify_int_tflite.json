@@ -1,0 +1,22 @@
+{
+  "tmdl": "convert\\asl_tflite.tmdl",
+  "model_bytes": 2624,
+  "layer_cnt": 3,
+  "buf_size": 80,
+  "in_dims": [
+    1,
+    1,
+    1,
+    42
+  ],
+  "out_dims": [
+    1,
+    1,
+    1,
+    5
+  ],
+  "test_samples": 1507,
+  "int8_test_accuracy": 0.9223623092236231,
+  "float_prediction_agreement": 0.9555408095554081,
+  "agreement_samples": 1507
+}

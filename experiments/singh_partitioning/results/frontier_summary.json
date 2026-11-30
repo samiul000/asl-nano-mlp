@@ -1,0 +1,9 @@
+{
+  "measured_fit_weights": {
+    "32": 416,
+    "16": 768,
+    "8": 1536
+  },
+  "analytical_budget_b": 2048,
+  "note": "measured sits below the 2048/width ceiling because the sketch carries input/accumulator buffers and stack"
+}

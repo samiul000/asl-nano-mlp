@@ -1,0 +1,212 @@
+[
+  {
+    "id": "fp32_flash_b1",
+    "precision": 0,
+    "stage": 0,
+    "batch": 1,
+    "ok": true,
+    "flash_b": 7626,
+    "static_sram_b": 470,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\fp32_flash_b1",
+    "error": null
+  },
+  {
+    "id": "fp32_flash_b2",
+    "precision": 0,
+    "stage": 0,
+    "batch": 2,
+    "ok": true,
+    "flash_b": 7816,
+    "static_sram_b": 663,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\fp32_flash_b2",
+    "error": null
+  },
+  {
+    "id": "fp32_flash_b3",
+    "precision": 0,
+    "stage": 0,
+    "batch": 3,
+    "ok": true,
+    "flash_b": 7744,
+    "static_sram_b": 856,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\fp32_flash_b3",
+    "error": null
+  },
+  {
+    "id": "fp32_ram_b1",
+    "precision": 0,
+    "stage": 1,
+    "batch": 1,
+    "ok": true,
+    "flash_b": 7750,
+    "static_sram_b": 1494,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\fp32_ram_b1",
+    "error": null
+  },
+  {
+    "id": "fp32_ram_b2",
+    "precision": 0,
+    "stage": 1,
+    "batch": 2,
+    "ok": true,
+    "flash_b": 7932,
+    "static_sram_b": 1687,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\fp32_ram_b2",
+    "error": null
+  },
+  {
+    "id": "fp32_ram_b3",
+    "precision": 0,
+    "stage": 1,
+    "batch": 3,
+    "ok": true,
+    "flash_b": 7838,
+    "static_sram_b": 1880,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\fp32_ram_b3",
+    "error": null
+  },
+  {
+    "id": "int16_flash_b1",
+    "precision": 1,
+    "stage": 0,
+    "batch": 1,
+    "ok": true,
+    "flash_b": 6830,
+    "static_sram_b": 470,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int16_flash_b1",
+    "error": null
+  },
+  {
+    "id": "int16_flash_b2",
+    "precision": 1,
+    "stage": 0,
+    "batch": 2,
+    "ok": true,
+    "flash_b": 7014,
+    "static_sram_b": 663,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int16_flash_b2",
+    "error": null
+  },
+  {
+    "id": "int16_flash_b3",
+    "precision": 1,
+    "stage": 0,
+    "batch": 3,
+    "ok": true,
+    "flash_b": 6940,
+    "static_sram_b": 856,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int16_flash_b3",
+    "error": null
+  },
+  {
+    "id": "int16_ram_b1",
+    "precision": 1,
+    "stage": 1,
+    "batch": 1,
+    "ok": true,
+    "flash_b": 6976,
+    "static_sram_b": 1494,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int16_ram_b1",
+    "error": null
+  },
+  {
+    "id": "int16_ram_b2",
+    "precision": 1,
+    "stage": 1,
+    "batch": 2,
+    "ok": true,
+    "flash_b": 7188,
+    "static_sram_b": 1687,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int16_ram_b2",
+    "error": null
+  },
+  {
+    "id": "int16_ram_b3",
+    "precision": 1,
+    "stage": 1,
+    "batch": 3,
+    "ok": true,
+    "flash_b": 7096,
+    "static_sram_b": 1880,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int16_ram_b3",
+    "error": null
+  },
+  {
+    "id": "int8_flash_b1",
+    "precision": 2,
+    "stage": 0,
+    "batch": 1,
+    "ok": true,
+    "flash_b": 6106,
+    "static_sram_b": 470,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int8_flash_b1",
+    "error": null
+  },
+  {
+    "id": "int8_flash_b2",
+    "precision": 2,
+    "stage": 0,
+    "batch": 2,
+    "ok": true,
+    "flash_b": 6290,
+    "static_sram_b": 663,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int8_flash_b2",
+    "error": null
+  },
+  {
+    "id": "int8_flash_b3",
+    "precision": 2,
+    "stage": 0,
+    "batch": 3,
+    "ok": true,
+    "flash_b": 6216,
+    "static_sram_b": 856,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int8_flash_b3",
+    "error": null
+  },
+  {
+    "id": "int8_ram_b1",
+    "precision": 2,
+    "stage": 1,
+    "batch": 1,
+    "ok": true,
+    "flash_b": 6256,
+    "static_sram_b": 1494,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int8_ram_b1",
+    "error": null
+  },
+  {
+    "id": "int8_ram_b2",
+    "precision": 2,
+    "stage": 1,
+    "batch": 2,
+    "ok": true,
+    "flash_b": 6472,
+    "static_sram_b": 1687,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int8_ram_b2",
+    "error": null
+  },
+  {
+    "id": "int8_ram_b3",
+    "precision": 2,
+    "stage": 1,
+    "batch": 3,
+    "ok": true,
+    "flash_b": 6372,
+    "static_sram_b": 1880,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\int8_ram_b3",
+    "error": null
+  },
+  {
+    "id": "unsplit_fp32_ram",
+    "precision": 0,
+    "stage": 1,
+    "batch": 1,
+    "ok": false,
+    "flash_b": 3286,
+    "static_sram_b": 3068,
+    "fits_sram": false,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_mnist\\unsplit_fp32_ram",
+    "error": "SRAM overflow: 716 FP32 parameters = 2,864 B > 2,048 B"
+  }
+]

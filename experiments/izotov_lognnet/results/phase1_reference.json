@@ -1,0 +1,7 @@
+{
+  "dataset": "mnist_test",
+  "n": 10000,
+  "accuracy": 0.8201,
+  "paper_reported_accuracy": 0.82,
+  "note": "paper abstract reports ~82% for the LogNNet MNIST result; the exact P for that figure is in the paper's table, not the abstract"
+}

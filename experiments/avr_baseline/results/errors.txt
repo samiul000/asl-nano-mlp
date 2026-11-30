@@ -1,0 +1,5 @@
+s3 k3: upload failed:  resp=0x00
+Error: programmer is not responding
+Warning: attempt 10 of 10: not in sync: resp=0x00
+Error: unable to open port COM5 for programmer arduino
+Failed uploading: uploading error: exit status 1

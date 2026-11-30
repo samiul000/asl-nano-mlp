@@ -1,0 +1,167 @@
+{
+  "test_samples": 1507,
+  "calibration": "int8 representative dataset drawn only from dataset/train.csv (no test samples)",
+  "accuracy": {
+    "float": 0.8958,
+    "int16_firmware_path": 0.8905,
+    "int8_tinymaix_sim": 0.9224,
+    "int16_reference_device": 0.8905,
+    "tinymaix_int8_device": 0.9237
+  },
+  "agreement_matrix": {
+    "float": {
+      "float": 1.0,
+      "int16_firmware_path": 0.9834,
+      "int8_tinymaix_sim": 0.9555,
+      "int16_reference_device": 0.9834,
+      "tinymaix_int8_device": 0.9536
+    },
+    "int16_firmware_path": {
+      "float": 0.9834,
+      "int16_firmware_path": 1.0,
+      "int8_tinymaix_sim": 0.9522,
+      "int16_reference_device": 1.0,
+      "tinymaix_int8_device": 0.9516
+    },
+    "int8_tinymaix_sim": {
+      "float": 0.9555,
+      "int16_firmware_path": 0.9522,
+      "int8_tinymaix_sim": 1.0,
+      "int16_reference_device": 0.9522,
+      "tinymaix_int8_device": 0.9881
+    },
+    "int16_reference_device": {
+      "float": 0.9834,
+      "int16_firmware_path": 1.0,
+      "int8_tinymaix_sim": 0.9522,
+      "int16_reference_device": 1.0,
+      "tinymaix_int8_device": 0.9516
+    },
+    "tinymaix_int8_device": {
+      "float": 0.9536,
+      "int16_firmware_path": 0.9516,
+      "int8_tinymaix_sim": 0.9881,
+      "int16_reference_device": 0.9516,
+      "tinymaix_int8_device": 1.0
+    }
+  },
+  "tinymaix_device_vs_software_reference": {
+    "agreement": 0.9881,
+    "mismatch_count": 18,
+    "mismatch_samples": [
+      {
+        "idx": 130,
+        "ground_truth": "A",
+        "device_pred": "B",
+        "sim_pred": "A"
+      },
+      {
+        "idx": 242,
+        "ground_truth": "E",
+        "device_pred": "A",
+        "sim_pred": "C"
+      },
+      {
+        "idx": 561,
+        "ground_truth": "E",
+        "device_pred": "E",
+        "sim_pred": "A"
+      },
+      {
+        "idx": 587,
+        "ground_truth": "C",
+        "device_pred": "B",
+        "sim_pred": "C"
+      },
+      {
+        "idx": 654,
+        "ground_truth": "A",
+        "device_pred": "A",
+        "sim_pred": "C"
+      },
+      {
+        "idx": 735,
+        "ground_truth": "D",
+        "device_pred": "A",
+        "sim_pred": "D"
+      },
+      {
+        "idx": 813,
+        "ground_truth": "B",
+        "device_pred": "B",
+        "sim_pred": "A"
+      },
+      {
+        "idx": 902,
+        "ground_truth": "C",
+        "device_pred": "C",
+        "sim_pred": "B"
+      },
+      {
+        "idx": 907,
+        "ground_truth": "E",
+        "device_pred": "E",
+        "sim_pred": "A"
+      },
+      {
+        "idx": 921,
+        "ground_truth": "B",
+        "device_pred": "C",
+        "sim_pred": "A"
+      },
+      {
+        "idx": 923,
+        "ground_truth": "B",
+        "device_pred": "A",
+        "sim_pred": "B"
+      },
+      {
+        "idx": 932,
+        "ground_truth": "A",
+        "device_pred": "A",
+        "sim_pred": "C"
+      },
+      {
+        "idx": 1246,
+        "ground_truth": "A",
+        "device_pred": "C",
+        "sim_pred": "A"
+      },
+      {
+        "idx": 1365,
+        "ground_truth": "A",
+        "device_pred": "B",
+        "sim_pred": "C"
+      },
+      {
+        "idx": 1428,
+        "ground_truth": "A",
+        "device_pred": "C",
+        "sim_pred": "A"
+      },
+      {
+        "idx": 1435,
+        "ground_truth": "A",
+        "device_pred": "C",
+        "sim_pred": "B"
+      },
+      {
+        "idx": 1459,
+        "ground_truth": "B",
+        "device_pred": "B",
+        "sim_pred": "D"
+      },
+      {
+        "idx": 1466,
+        "ground_truth": "B",
+        "device_pred": "B",
+        "sim_pred": "A"
+      }
+    ]
+  },
+  "int16_device_vs_simulation": {
+    "agreement": 1.0,
+    "mismatch_count": 0,
+    "mismatch_samples": []
+  }
+}

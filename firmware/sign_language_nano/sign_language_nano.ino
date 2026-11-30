@@ -6,8 +6,6 @@
  * on an SSD1306 OLED display/Serial port.
  *
  * Built by Al Mahmud Samiul
- * Email: amsamiul.dev@gmail.com; Website: https://amsamiul.vercel.app
- * Licensed under ""
 */
 
 #include <Wire.h>

@@ -1,0 +1,10 @@
+{
+  "id": "primary_int16",
+  "source": "experiments\\avr_baseline\\firmware\\asl_int16",
+  "defines": "-Iexperiments\\common -DKERNEL=0",
+  "ok": true,
+  "flash_b": 11188,
+  "static_sram_b": 736,
+  "build_dir": "experiments\\izotov_lognnet\\results\\build_primary\\k0",
+  "error": null
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "reference_int16",
+    "note": "primary 42-32-16-5 direct-flash int16 (avr_baseline K0)",
+    "defines": "-Iexperiments\\common -DKERNEL=0",
+    "ok": true,
+    "flash_b": 11188,
+    "static_sram_b": 736,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_reference\\reference_int16",
+    "error": null
+  },
+  {
+    "id": "optimised_int16",
+    "note": "inline-assembly int16 kernel (avr_baseline K3)",
+    "defines": "-Iexperiments\\common -DKERNEL=3",
+    "ok": true,
+    "flash_b": 11430,
+    "static_sram_b": 752,
+    "build_dir": "experiments\\singh_partitioning\\results\\build_reference\\optimised_int16",
+    "error": null
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "source_ckpt": "model.pt",
+  "layers": [
+    {
+      "index": 0,
+      "in": 42,
+      "out": 32,
+      "relu": true
+    },
+    {
+      "index": 1,
+      "in": 32,
+      "out": 16,
+      "relu": true
+    },
+    {
+      "index": 2,
+      "in": 16,
+      "out": 5,
+      "relu": false
+    }
+  ],
+  "test_samples": 1507,
+  "float_test_accuracy": 0.8958195089581951,
+  "expected_float_accuracy": 0.8958,
+  "matches_reference": true
+}

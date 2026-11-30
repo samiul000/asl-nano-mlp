@@ -1,0 +1,69 @@
+{
+  "model": "16-16-12-12-10 shared-bias ELU/sigmoid",
+  "split": {
+    "train": 48000,
+    "val": 12000,
+    "test": 10000,
+    "split_seed": 12345,
+    "train_seeds": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "seeds": [
+    {
+      "seed": 1,
+      "val_acc": 0.9619166666666666,
+      "test_acc": 0.9644,
+      "test_acc_int16": 0.9644,
+      "test_acc_int8": 0.9647,
+      "epochs": 30
+    },
+    {
+      "seed": 2,
+      "val_acc": 0.9665,
+      "test_acc": 0.9694,
+      "test_acc_int16": 0.9693,
+      "test_acc_int8": 0.9689,
+      "epochs": 86
+    },
+    {
+      "seed": 3,
+      "val_acc": 0.9674166666666667,
+      "test_acc": 0.9699,
+      "test_acc_int16": 0.9699,
+      "test_acc_int8": 0.9695,
+      "epochs": 99
+    },
+    {
+      "seed": 4,
+      "val_acc": 0.9685,
+      "test_acc": 0.9686,
+      "test_acc_int16": 0.9686,
+      "test_acc_int8": 0.9682,
+      "epochs": 92
+    },
+    {
+      "seed": 5,
+      "val_acc": 0.967,
+      "test_acc": 0.9684,
+      "test_acc_int16": 0.9684,
+      "test_acc_int8": 0.9683,
+      "epochs": 73
+    }
+  ],
+  "mean_test_acc": 0.96814,
+  "median_test_acc": 0.9686,
+  "primary_seed": 4,
+  "paper": {
+    "val_acc": 0.9682,
+    "train_acc": 0.9719,
+    "test_acc": 0.9722,
+    "test_loss": 0.0899,
+    "int16": 0.9721,
+    "int8": 0.9723
+  }
+}

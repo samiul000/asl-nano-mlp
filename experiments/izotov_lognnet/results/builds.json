@@ -1,0 +1,122 @@
+[
+  {
+    "id": "p10_l0",
+    "p": 10,
+    "variant": 0,
+    "ok": true,
+    "flash_b": 7106,
+    "static_sram_b": 615,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p10_l0",
+    "error": null
+  },
+  {
+    "id": "p10_l1",
+    "p": 10,
+    "variant": 1,
+    "ok": true,
+    "flash_b": 7174,
+    "static_sram_b": 615,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p10_l1",
+    "error": null
+  },
+  {
+    "id": "p10_l2",
+    "p": 10,
+    "variant": 2,
+    "ok": true,
+    "flash_b": 7078,
+    "static_sram_b": 615,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p10_l2",
+    "error": null
+  },
+  {
+    "id": "p10_l3",
+    "p": 10,
+    "variant": 3,
+    "ok": true,
+    "flash_b": 7634,
+    "static_sram_b": 615,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p10_l3",
+    "error": null
+  },
+  {
+    "id": "p20_l0",
+    "p": 20,
+    "variant": 0,
+    "ok": true,
+    "flash_b": 7426,
+    "static_sram_b": 655,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p20_l0",
+    "error": null
+  },
+  {
+    "id": "p20_l1",
+    "p": 20,
+    "variant": 1,
+    "ok": true,
+    "flash_b": 7494,
+    "static_sram_b": 655,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p20_l1",
+    "error": null
+  },
+  {
+    "id": "p20_l2",
+    "p": 20,
+    "variant": 2,
+    "ok": true,
+    "flash_b": 7398,
+    "static_sram_b": 655,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p20_l2",
+    "error": null
+  },
+  {
+    "id": "p20_l3",
+    "p": 20,
+    "variant": 3,
+    "ok": true,
+    "flash_b": 8814,
+    "static_sram_b": 655,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p20_l3",
+    "error": null
+  },
+  {
+    "id": "p30_l0",
+    "p": 30,
+    "variant": 0,
+    "ok": true,
+    "flash_b": 7746,
+    "static_sram_b": 695,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p30_l0",
+    "error": null
+  },
+  {
+    "id": "p30_l1",
+    "p": 30,
+    "variant": 1,
+    "ok": true,
+    "flash_b": 7814,
+    "static_sram_b": 695,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p30_l1",
+    "error": null
+  },
+  {
+    "id": "p30_l2",
+    "p": 30,
+    "variant": 2,
+    "ok": true,
+    "flash_b": 7718,
+    "static_sram_b": 695,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p30_l2",
+    "error": null
+  },
+  {
+    "id": "p30_l3",
+    "p": 30,
+    "variant": 3,
+    "ok": true,
+    "flash_b": 9994,
+    "static_sram_b": 695,
+    "build_dir": "experiments\\izotov_lognnet\\results\\build\\p30_l3",
+    "error": null
+  }
+]

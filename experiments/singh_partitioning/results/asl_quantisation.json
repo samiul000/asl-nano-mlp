@@ -1,0 +1,25 @@
+{
+  "n_test": 1507,
+  "variants": {
+    "fp32": {
+      "test_accuracy": 0.8944923689449237,
+      "agreement_vs_fp32": 1.0
+    },
+    "int16_perneuron": {
+      "test_accuracy": 0.8944923689449237,
+      "agreement_vs_fp32": 1.0
+    },
+    "int16_perlayer": {
+      "test_accuracy": 0.8944923689449237,
+      "agreement_vs_fp32": 1.0
+    },
+    "int8_perneuron": {
+      "test_accuracy": 0.880557398805574,
+      "agreement_vs_fp32": 0.9787657597876576
+    },
+    "int8_perlayer": {
+      "test_accuracy": 0.9024552090245521,
+      "agreement_vs_fp32": 0.9781021897810219
+    }
+  }
+}

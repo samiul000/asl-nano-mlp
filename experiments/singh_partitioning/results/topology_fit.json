@@ -1,0 +1,225 @@
+{
+  "frontier_weights": {
+    "32": 416,
+    "16": 768,
+    "8": 1536
+  },
+  "note": "fits = layer weight count <= the measured single-layer RAM frontier for that staging width; biases are excluded from the count.",
+  "topologies": {
+    "small1": {
+      "shape": "42-16-8-5",
+      "total_weights": 840,
+      "layers": [
+        {
+          "layer": "42x16",
+          "weights": 672,
+          "fits": {
+            "32": false,
+            "16": true,
+            "8": true
+          }
+        },
+        {
+          "layer": "16x8",
+          "weights": 128,
+          "fits": {
+            "32": true,
+            "16": true,
+            "8": true
+          }
+        },
+        {
+          "layer": "8x5",
+          "weights": 40,
+          "fits": {
+            "32": true,
+            "16": true,
+            "8": true
+          }
+        }
+      ],
+      "all_layers_fit": {
+        "32": false,
+        "16": true,
+        "8": true
+      },
+      "first_failing_layer": {
+        "32": "42x16",
+        "16": null,
+        "8": null
+      }
+    },
+    "small2": {
+      "shape": "42-24-12-5",
+      "total_weights": 1356,
+      "layers": [
+        {
+          "layer": "42x24",
+          "weights": 1008,
+          "fits": {
+            "32": false,
+            "16": false,
+            "8": true
+          }
+        },
+        {
+          "layer": "24x12",
+          "weights": 288,
+          "fits": {
+            "32": true,
+            "16": true,
+            "8": true
+          }
+        },
+        {
+          "layer": "12x5",
+          "weights": 60,
+          "fits": {
+            "32": true,
+            "16": true,
+            "8": true
+          }
+        }
+      ],
+      "all_layers_fit": {
+        "32": false,
+        "16": false,
+        "8": true
+      },
+      "first_failing_layer": {
+        "32": "42x24",
+        "16": "42x24",
+        "8": null
+      }
+    },
+    "current": {
+      "shape": "42-32-16-5",
+      "total_weights": 1936,
+      "layers": [
+        {
+          "layer": "42x32",
+          "weights": 1344,
+          "fits": {
+            "32": false,
+            "16": false,
+            "8": true
+          }
+        },
+        {
+          "layer": "32x16",
+          "weights": 512,
+          "fits": {
+            "32": false,
+            "16": true,
+            "8": true
+          }
+        },
+        {
+          "layer": "16x5",
+          "weights": 80,
+          "fits": {
+            "32": true,
+            "16": true,
+            "8": true
+          }
+        }
+      ],
+      "all_layers_fit": {
+        "32": false,
+        "16": false,
+        "8": true
+      },
+      "first_failing_layer": {
+        "32": "42x32",
+        "16": "42x32",
+        "8": null
+      }
+    },
+    "large1": {
+      "shape": "42-48-24-5",
+      "total_weights": 3288,
+      "layers": [
+        {
+          "layer": "42x48",
+          "weights": 2016,
+          "fits": {
+            "32": false,
+            "16": false,
+            "8": false
+          }
+        },
+        {
+          "layer": "48x24",
+          "weights": 1152,
+          "fits": {
+            "32": false,
+            "16": false,
+            "8": true
+          }
+        },
+        {
+          "layer": "24x5",
+          "weights": 120,
+          "fits": {
+            "32": true,
+            "16": true,
+            "8": true
+          }
+        }
+      ],
+      "all_layers_fit": {
+        "32": false,
+        "16": false,
+        "8": false
+      },
+      "first_failing_layer": {
+        "32": "42x48",
+        "16": "42x48",
+        "8": "42x48"
+      }
+    },
+    "large2": {
+      "shape": "42-64-32-5",
+      "total_weights": 4896,
+      "layers": [
+        {
+          "layer": "42x64",
+          "weights": 2688,
+          "fits": {
+            "32": false,
+            "16": false,
+            "8": false
+          }
+        },
+        {
+          "layer": "64x32",
+          "weights": 2048,
+          "fits": {
+            "32": false,
+            "16": false,
+            "8": false
+          }
+        },
+        {
+          "layer": "32x5",
+          "weights": 160,
+          "fits": {
+            "32": true,
+            "16": true,
+            "8": true
+          }
+        }
+      ],
+      "all_layers_fit": {
+        "32": false,
+        "16": false,
+        "8": false
+      },
+      "first_failing_layer": {
+        "32": "42x64",
+        "16": "42x64",
+        "8": "42x64"
+      }
+    }
+  }
+}

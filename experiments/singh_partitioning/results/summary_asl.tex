@@ -1,0 +1,16 @@
+\begin{tabular}{lrrrrr}
+\toprule
+Config & Flash (B) & SRAM (B) & Accuracy & Median $\mu$s & L0 $\mu$s \\
+\midrule
+fp32_flash & 14116 & 1051 & 0.8945 & 35363.00 & 25596.00 \\
+fp32_ram & 14244 & 6427 & -- & -- & -- \\
+int16_pn_flash & 10558 & 1051 & 0.8945 & 61997.00 & 44088.00 \\
+int16_pl_flash & 10558 & 1051 & 0.8945 & 62514.00 & 44564.00 \\
+int16_pl_ram & 10760 & 6427 & -- & -- & -- \\
+int8_pn_flash & 8612 & 1051 & 0.8806 & 61547.00 & 43764.00 \\
+int8_pl_flash & 8612 & 1051 & 0.9025 & 61933.00 & 44008.00 \\
+int8_pl_ram & 8794 & 6427 & -- & -- & -- \\
+reference_int16 & 11188 & 736 & 0.8905 & 9646.50 & 6552.00 \\
+optimised_int16 & 11430 & 752 & 0.8905 & 6713.00 & 4508.00 \\
+\bottomrule
+\end{tabular}

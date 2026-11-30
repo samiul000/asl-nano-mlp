@@ -9,8 +9,6 @@
  * Used as accuracy baseline - INT16/INT8 are compared against this.
  *
  * Built by Al Mahmud Samiul
- * Email: amsamiul.dev@gmail.com; Website: https://amsamiul.vercel.app
- * Licensed under ""
 */
 
 #include <Wire.h>

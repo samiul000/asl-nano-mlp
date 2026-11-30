@@ -1,0 +1,10 @@
+{
+  "example": "FeedForward_double_Xor",
+  "library_commit": "92ae6118c11cee9afab3b3b1af336a7b545113ea",
+  "ok": true,
+  "flash_b": 6280,
+  "static_sram_b": 824,
+  "build_dir": "experiments\\singh_partitioning\\results\\build_phase0",
+  "ran_on_board": false,
+  "error": null
+}

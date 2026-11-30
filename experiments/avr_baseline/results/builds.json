@@ -1,0 +1,242 @@
+[
+  {
+    "id": "k0",
+    "note": "reference loops",
+    "defines": "-Iexperiments\\common -DKERNEL=0",
+    "ok": true,
+    "flash_b": 11188,
+    "static_sram_b": 736,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k0",
+    "error": null
+  },
+  {
+    "id": "k1",
+    "note": "pointer walk",
+    "defines": "-Iexperiments\\common -DKERNEL=1",
+    "ok": true,
+    "flash_b": 11188,
+    "static_sram_b": 736,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k1",
+    "error": null
+  },
+  {
+    "id": "k2u2",
+    "note": "unroll 2",
+    "defines": "-Iexperiments\\common -DKERNEL=2 -DUNROLL=2",
+    "ok": true,
+    "flash_b": 11324,
+    "static_sram_b": 736,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k2u2",
+    "error": null
+  },
+  {
+    "id": "k2u4",
+    "note": "unroll 4",
+    "defines": "-Iexperiments\\common -DKERNEL=2 -DUNROLL=4",
+    "ok": true,
+    "flash_b": 11398,
+    "static_sram_b": 736,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k2u4",
+    "error": null
+  },
+  {
+    "id": "k2u8",
+    "note": "unroll 8",
+    "defines": "-Iexperiments\\common -DKERNEL=2 -DUNROLL=8",
+    "ok": true,
+    "flash_b": 11540,
+    "static_sram_b": 736,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k2u8",
+    "error": null
+  },
+  {
+    "id": "k3",
+    "note": "inline asm mul + lpm",
+    "defines": "-Iexperiments\\common -DKERNEL=3",
+    "ok": true,
+    "flash_b": 11430,
+    "static_sram_b": 752,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k3",
+    "error": null
+  },
+  {
+    "id": "k0_o2",
+    "note": "flag sweep",
+    "defines": "-Iexperiments\\common -DKERNEL=0 -O2",
+    "ok": true,
+    "flash_b": 11722,
+    "static_sram_b": 736,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k0_o2",
+    "error": null
+  },
+  {
+    "id": "k0_o3",
+    "note": "flag sweep",
+    "defines": "-Iexperiments\\common -DKERNEL=0 -O3",
+    "ok": true,
+    "flash_b": 19470,
+    "static_sram_b": 736,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k0_o3",
+    "error": null
+  },
+  {
+    "id": "k0_o3unroll",
+    "note": "flag sweep",
+    "defines": "-Iexperiments\\common -DKERNEL=0 -O3 -funroll-loops",
+    "ok": true,
+    "flash_b": 22426,
+    "static_sram_b": 736,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k0_o3unroll",
+    "error": null
+  },
+  {
+    "id": "k3_o2",
+    "note": "flag sweep",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -O2",
+    "ok": true,
+    "flash_b": 11938,
+    "static_sram_b": 752,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k3_o2",
+    "error": null
+  },
+  {
+    "id": "k3_o3",
+    "note": "flag sweep",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -O3",
+    "ok": true,
+    "flash_b": 16484,
+    "static_sram_b": 752,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k3_o3",
+    "error": null
+  },
+  {
+    "id": "k3_o3unroll",
+    "note": "flag sweep",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -O3 -funroll-loops",
+    "ok": true,
+    "flash_b": 23398,
+    "static_sram_b": 752,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\k3_o3unroll",
+    "error": null
+  },
+  {
+    "id": "b0_k1",
+    "note": "memcpy_P + reference kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=0 -DBLOCK_K=1",
+    "ok": true,
+    "flash_b": 11398,
+    "static_sram_b": 820,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b0_k1",
+    "error": null
+  },
+  {
+    "id": "b0_k2",
+    "note": "memcpy_P + reference kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=0 -DBLOCK_K=2",
+    "ok": true,
+    "flash_b": 11392,
+    "static_sram_b": 904,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b0_k2",
+    "error": null
+  },
+  {
+    "id": "b0_k4",
+    "note": "memcpy_P + reference kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=0 -DBLOCK_K=4",
+    "ok": true,
+    "flash_b": 11392,
+    "static_sram_b": 1072,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b0_k4",
+    "error": null
+  },
+  {
+    "id": "b0_k8",
+    "note": "memcpy_P + reference kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=0 -DBLOCK_K=8",
+    "ok": true,
+    "flash_b": 11392,
+    "static_sram_b": 1408,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b0_k8",
+    "error": null
+  },
+  {
+    "id": "b1_k1",
+    "note": "memcpy_P + asm kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -DBLOCK_K=1",
+    "ok": true,
+    "flash_b": 11724,
+    "static_sram_b": 836,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b1_k1",
+    "error": null
+  },
+  {
+    "id": "b1_k2",
+    "note": "memcpy_P + asm kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -DBLOCK_K=2",
+    "ok": true,
+    "flash_b": 11716,
+    "static_sram_b": 920,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b1_k2",
+    "error": null
+  },
+  {
+    "id": "b1_k4",
+    "note": "memcpy_P + asm kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -DBLOCK_K=4",
+    "ok": true,
+    "flash_b": 11716,
+    "static_sram_b": 1088,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b1_k4",
+    "error": null
+  },
+  {
+    "id": "b1_k8",
+    "note": "memcpy_P + asm kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -DBLOCK_K=8",
+    "ok": true,
+    "flash_b": 11716,
+    "static_sram_b": 1424,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b1_k8",
+    "error": null
+  },
+  {
+    "id": "b2_k1",
+    "note": "asm copy + asm kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -DBLOCK_K=1 -DCOPY_ASM=1",
+    "ok": true,
+    "flash_b": 11712,
+    "static_sram_b": 836,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b2_k1",
+    "error": null
+  },
+  {
+    "id": "b2_k2",
+    "note": "asm copy + asm kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -DBLOCK_K=2 -DCOPY_ASM=1",
+    "ok": true,
+    "flash_b": 11704,
+    "static_sram_b": 920,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b2_k2",
+    "error": null
+  },
+  {
+    "id": "b2_k4",
+    "note": "asm copy + asm kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -DBLOCK_K=4 -DCOPY_ASM=1",
+    "ok": true,
+    "flash_b": 11704,
+    "static_sram_b": 1088,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b2_k4",
+    "error": null
+  },
+  {
+    "id": "b2_k8",
+    "note": "asm copy + asm kernel",
+    "defines": "-Iexperiments\\common -DKERNEL=3 -DBLOCK_K=8 -DCOPY_ASM=1",
+    "ok": true,
+    "flash_b": 11704,
+    "static_sram_b": 1424,
+    "build_dir": "experiments\\avr_baseline\\results\\build\\b2_k8",
+    "error": null
+  }
+]
